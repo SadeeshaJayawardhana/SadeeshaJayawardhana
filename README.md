@@ -68,6 +68,6 @@ Full ML pipeline on the "Give Me Some Credit" dataset: EDA, feature engineering,
 
 <div align="center">
 
-_Currently exploring: applied ML in finance_
+_Currently debugging: my code, my life choices, occasionally both_
 
 </div>
