@@ -60,8 +60,6 @@ Full ML pipeline on the "Give Me Some Credit" dataset: EDA, feature engineering,
 <img src="https://github-readme-stats.vercel.app/api?username=SadeeshaJayawardhana&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=SadeeshaJayawardhana&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SadeeshaJayawardhana&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="90%" />
-
 </div>
 
 ---
